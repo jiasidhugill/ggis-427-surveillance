@@ -1,4 +1,13 @@
 
+.carousel {
+    width: 25vw;
+}
+
+.carousel img {
+    width: 100%;
+    height: auto;
+}
+
 .main-idea {
     width: 100vh;
 }
