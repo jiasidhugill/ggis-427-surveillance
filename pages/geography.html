@@ -4,13 +4,20 @@
     <title>Geography</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
     <link rel="stylesheet" href="../styles.css">
-    <script src="../scripts.js"></script>
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 </head>
 <body>
+    <h1>
+        PART I: GEOGRAPHY
+    </h1>
     <p>
-        I know where you are. Yes, you reading this.
+        How would you feel if I knew <a href="isolating.org">where you are?</a> Try clicking
+        that link and see what a simple web search can reveal about you.
     </p>
-    <h1>Isolating.org</h1>
     <p>
         If any of that was wrong, congratulations on having great internet safety! For a vast majority of people, though, 
         that isn't the case. Any search that goes through a Chrome search browser goes straight to Google's servers; the 
@@ -27,15 +34,36 @@
         the Main Library and South Quad, and grabbing a bite between study sessions at the Grainger Engineering Library, 
         I found, photographed, and mapped the following posters.
     </p>
-    <h1>Map of data centers</h1>
+    <div id="map"></div>
+    <script src="../script.js"></script>
     <p>
         I'm mentioning my daily routine to let you know that this is far from a comprehensive survey; this exercise is 
         biased by the places I tend to frequent. That being said, I find it interesting that there were quite a few of 
         these flyers in and around North Campus, where the engineering majors are housed.
     </p>
-    <h1>Reddit</h1>
+    <div class="reddit-div">
+        <blockquote class="reddit-embed-bq" style="height:500px" data-embed-height="240">
+<a href="https://www.reddit.com/r/UIUC/comments/1rh7jv7/tell_champaign_to_end_its_contract_with_flock/">Tell Champaign To End Its Contract With Flock Safety!</a><br> by
+<a href="https://www.reddit.com/user/CakePlanet75/">u/CakePlanet75</a> in
+<a href="https://www.reddit.com/r/UIUC/">UIUC</a>
+</blockquote><script async="" src="https://embed.reddit.com/widgets.js" charset="UTF-8"></script>
+
+        <blockquote class="reddit-embed-bq" style="height:316px" data-embed-height="316">
+        <a href="https://www.reddit.com/r/UIUC/comments/1u80zsf/i_hope_all_the_flock_cameras_are_okay_in_the/">I hope all the Flock cameras are okay in the storms tomorrow</a><br> by
+        <a href="https://www.reddit.com/user/OppressedCyclingRace/">u/OppressedCyclingRace</a> in
+        <a href="https://www.reddit.com/r/UIUC/">UIUC</a>
+        </blockquote><script async="" src="https://embed.reddit.com/widgets.js" charset="UTF-8"></script>
+
+        <blockquote class="reddit-embed-bq" style="height:500px" data-embed-height="240">
+<a href="https://www.reddit.com/r/UIUC/comments/1stxcoj/there_are_roughly_144_flock_cameras_in_champaign/">There are roughly 144 flock cameras in Champaign county. This website shows you exactly where they are.</a><br> by
+<a href="https://www.reddit.com/user/Captain_Coitus/">u/Captain_Coitus</a> in
+<a href="https://www.reddit.com/r/UIUC/">UIUC</a>
+</blockquote><script async="" src="https://embed.reddit.com/widgets.js" charset="UTF-8"></script>
+
+    </div>
     <p>
-        The UIUC Reddit is another source of anti-Flock sentiment, with posts decrying Flock's relationship with 
+        The UIUC Reddit is another source of anti-Flock sentiment, ranging from comedic to serious,
+        with posts decrying Flock's relationship with 
         Immigrations and Customs Enforcement (ICE) or even (jokingly?) suggesting that individuals should damage 
         the physical cameras to prevent them from recording.
     </p>
@@ -86,13 +114,12 @@
         when it comes to the effects of government surveillance <a href="bibliography.html#source-5">[5]</a>. 
     </p>
     <p>At large, it's no surprise that people are so averse to being watched.</p>
-    <h1> Reddit pt. 2 </h1>
     <p>
         <strong>Where are you?</strong> In the U.S., surveillance is very concerned with this question. The question of who 
         gets to know where you are—and whether you get to decide what they know—is still being debated between 
         governments and citizens to this day. Techniques in the study of geography are deeply intertwined with the act
         of surveillance.
     </p>
-    <button><a href="power.html">Next: Power</a></button>
+    <div class="center"><button><a href="power.html">Next: Power</a></button></div>
 </body>
 </html>
